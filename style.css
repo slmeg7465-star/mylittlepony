@@ -1,0 +1,188 @@
+/* ===== ОБЩИЕ СТИЛИ СТРАНИЦЫ ===== */
+body {
+    font-family: "inter", system-ui, -apple-system, sans-serif;
+    background-color: #f2e4ff; /* Приоритет отдан последнему значению */
+    color: #330c49; /* Изменено с голубой опечатки на ваш темно-фиолетовый для читаемости */
+    max-width: 900px;
+    margin: 0 auto; 
+    padding: 30px 20px;
+    font-size: 16px;
+    background-image: url("https://d7px.jpg"); /* Исправлены пробелы в ссылке */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+h1 {
+    color: #5a0f6b;
+    background-color: #ce58c896;
+    margin-top: 0;
+    padding: 15px;
+}
+
+p {
+    margin-bottom: 15px;
+    line-height: 1.7; /* Исправлено: точка вместо запятой */
+    border-left: 4px solid #7a35e9;  
+    padding-left: 12px;              
+}
+
+/* ===== КЛАССЫ И КАРТОЧКИ ===== */
+.highlight {
+    background-color: #ded1f7; /* Исправлен сломанный формат цвета */
+    color: black;
+    padding: 2px 6px;
+}
+
+.card {
+    background: #f8f8f8;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+/* ===== ИЗОБРАЖЕНИЯ ===== */
+img {
+    border: 3px solid #aa42ad;
+    border-radius: 50%; /* Круглая картинка */
+    transition: transform 0.3s; 
+}
+
+img:hover { 
+    transform: scale(1.05); 
+}
+
+/* ===== КРАСИВОЕ МЕНЮ ===== */
+nav {
+    background-color: #9200cc23;
+    display: flex;          /* Ссылки встают в ряд */
+    gap: 4px;
+    padding: 6px;
+    margin-bottom: 25px;
+    border-radius: 0 0 10px 10px;   
+    transition: all 0.2s;
+}
+
+nav a {
+    color: #330c49;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+    transition: all 0.2s; /* Исправлено: точка вместо запятой и добавлена 's' */
+}
+
+nav a:hover {
+    background-color: #f9cdff;
+    color: #5a0f6b; /* Изменен блеклый розовый на темный для контраста на светлом фоне */
+}
+
+/* ===== ССЫЛКИ ВНЕ МЕНЮ ===== */
+a {
+    color: #aa42ad;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #d6006b;
+    text-decoration: underline;
+}
+
+a:active {
+    color: #e72590;
+}
+
+:visited {
+    color: #A855F7;
+}
+
+/* ===== КНОПКА ===== */
+.btn {
+    display: inline-block;
+    background-color: #ff83ee;
+    color: rgba(255, 227, 67, 0.856);
+    padding: 12px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+
+
+.btn:hover {
+    background-color: #0EA5E9;
+}
+
+.btn:active {
+    background-color: #0284C7;
+    nav {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+    }
+    
+    img {
+        transition: all 0.3s;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+    
+    img:hover {
+        transform: scale(1.06);
+        filter: brightness(0.85);
+    }
+
+}    
+
+
+
+/* ===== АДАПТИВНОСТЬ ДЛЯ ТЕЛЕФОНОВ ===== */
+@media (max-width: 600px) {
+    body {
+        padding: 8px;
+        font-size: 15px;
+    }    
+
+    nav {
+        flex-direction: column;  /* Меню становится вертикальным */
+        border-radius: 10px;
+    }    
+
+    nav a {
+        text-align: center;
+    }    
+
+    h1 {
+        font-size: 24px;
+    }    
+
+    img {
+        width: 100%;   
+        height: auto;
+        border-radius: 8px; /* На смартфонах круглую форму убираем, чтобы не сжимать фото */
+    }    
+}    
+
+.burst-star {
+    position: absolute;
+    pointer-events: none;
+    font-size: 18px;
+    animation: burstFly 0.7s ease-out forwards;
+}
+@keyframes burstFly {
+    to { transform: translate(var(--x), var(--y)); opacity: 0; }
+}
+.burst-star {
+    position: absolute;
+    pointer-events: none;
+    font-size: 18px;
+    animation: burstFly 0.7s ease-out forwards;
+}
+@keyframes burstFly {
+    to { transform: translate(var(--x), var(--y)); opacity: 0; }
+}
+
